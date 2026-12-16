@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Flet / compilación
+build/
+.flet/
+storage/
+*.egg-info/
+
+# NUNCA subir llaves de firma ni contraseñas
+*.jks
+*.keystore
+*.p12
+key.properties
+*.env
+.env
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
