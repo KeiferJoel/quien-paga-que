@@ -1,0 +1,39 @@
+[project]
+name = "quien-paga-que"
+version = "1.0.0"
+description = "Divide gastos en grupo sin internet ni cuentas"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Joel Keifer" }
+]
+dependencies = [
+    "flet>=1.1.4"
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli>=1.1.4",
+    "flet-desktop>=1.1.4",
+    "flet-web>=1.1.4",
+    "flet[test]>=1.1.4",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.flet]
+product = "¿Quién paga qué?"
+org = "com.keiferjoel"
+bundle_id = "com.keiferjoel.quienpagaque"
+company = "Joel Keifer"
+copyright = "Copyright (C) 2026 Joel Keifer"
+icon_background = "#FFE814"
+
+[tool.flet.android]
+adaptive_icon_background = "#FFE814"
+
+[tool.flet.app]
+path = "src"
